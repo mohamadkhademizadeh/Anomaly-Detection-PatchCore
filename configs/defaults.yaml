@@ -1,0 +1,10 @@
+features:
+  layers: ["layer2","layer3","layer4"]
+  stride: 16          # common stride (approx) for feature maps
+  normalize: true
+coreset:
+  fraction: 0.1       # keep 10% of most covering samples
+infer:
+  k: 5
+  heat_sigma: 4
+  resize_long: 512
